@@ -7,4 +7,4 @@
 ## Contribute
 For questions/comments/bugs/feature requests/wishes please create an [issue](https://github.com/abapinho/abapBlame/issues).
 
-If you want to contribute with code improvements here's the [UML class diagram] to help you understand the underlying architecture.
+If you want to contribute with code improvements here's the [UML class diagram](https://github.com/abapinho/abapBlame/wiki/UML-Class-Diagram) to help you understand the underlying architecture.
