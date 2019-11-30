@@ -6,3 +6,5 @@
 
 ## Contribute
 For questions/comments/bugs/feature requests/wishes please create an [issue](https://github.com/abapinho/abapBlame/issues).
+
+If you want to contribute with code improvements here's the [UML class diagram] to help you understand the underlying architecture.
